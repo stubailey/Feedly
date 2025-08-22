@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<opml version="1.0">
+    <head>
+        <title>Stuart subscriptions in feedly Cloud</title>
+    </head>
+    <body>
+        <outline text="Palantir" title="Palantir">
+            <outline type="rss" text="Palantir" title="Palantir" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCwed6_f0WcDIioXvMQfcP2Q" htmlUrl="https://www.youtube.com/channel/UCwed6_f0WcDIioXvMQfcP2Q"/>
+            <outline type="rss" text="&quot;palantir&quot; - Google News" title="&quot;palantir&quot; - Google News" xmlUrl="http://news.google.com/news?hl=en&amp;gl=us&amp;q=palantir&amp;um=1&amp;ie=UTF-8&amp;output=rss" htmlUrl="https://news.google.com/search?hl=en-US&amp;gl=US&amp;ceid=US:en&amp;q=palantir"/>
+            <outline type="rss" text="Palantir Technologies Inc. (0001321655)" title="Palantir Technologies Inc. (0001321655)" xmlUrl="http://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001321655&amp;type=&amp;dateb=&amp;owner=include&amp;start=0&amp;count=40&amp;output=atom" htmlUrl="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001321655&amp;owner=include&amp;start=0&amp;count=40"/>
+            <outline type="rss" text="Stories by Palantir on Medium" title="Stories by Palantir on Medium" xmlUrl="https://medium.com/feed/@palantir" htmlUrl="https://medium.com/@palantir?source=rss-1529195d9f13------2"/>
+            <outline type="rss" text="Palantir Blog - Medium" title="Palantir Blog - Medium" xmlUrl="https://medium.com/feed/palantir" htmlUrl="https://blog.palantir.com?source=rss----3c87dc14372f---4"/>
+        </outline>
+        <outline text="Newletters" title="Newletters">
+            <outline type="rss" text="No Mercy No Malice" title="No Mercy No Malice" xmlUrl="https://feedly.com/email/jcafcwmx0n6699fvzbd6"/>
+            <outline type="rss" text="Return on Security" title="Return on Security" xmlUrl="https://feedly.com/email/tnw1mml5idenxn3nkdny"/>
+            <outline type="rss" text="Ellen Nakashima" title="Ellen Nakashima" xmlUrl="http://www.washingtonpost.com/pb/people/ellen-nakashima?resType=rss" htmlUrl="https://www.washingtonpost.com"/>
+            <outline type="rss" text="Risky Business News" title="Risky Business News" xmlUrl="https://feedly.com/email/urnbpfv2r9s1zg5l5hyj"/>
+            <outline type="rss" text="UL" title="UL" xmlUrl="https://feedly.com/email/bbgmxy8m91hfrsbenqto"/>
+            <outline type="rss" text="Teddy's Radical Reports" title="Teddy's Radical Reports" xmlUrl="https://feedly.com/email/x4nvqets1lifx8oyhxn1"/>
+        </outline>
+        <outline text="Substation Attacks" title="Substation Attacks">
+            <outline type="rss" text="Substation Attack" title="Substation Attack" xmlUrl="https://feedly.com/f/alert/6c95794d-60b6-46c7-83e4-9dbae9c3cd53"/>
+            <outline type="rss" text="&quot;power grid attack&quot;" title="&quot;power grid attack&quot;" xmlUrl="https://feedly.com/f/alert/a4aa3ab3-e7e7-44b4-ae14-49174d5260e4"/>
+        </outline>
+        <outline text="Cybersecurity" title="Cybersecurity">
+            <outline type="rss" text="Graham Cluley" title="Graham Cluley" xmlUrl="http://feeds.feedburner.com/GrahamCluleysBlog" htmlUrl="https://grahamcluley.com"/>
+            <outline type="rss" text="Schneier on Security" title="Schneier on Security" xmlUrl="http://www.schneier.com/blog/index.rdf" htmlUrl="https://www.schneier.com/"/>
+            <outline type="rss" text="Security Affairs " title="Security Affairs " xmlUrl="http://securityaffairs.co/wordpress/feed" htmlUrl="https://securityaffairs.com/"/>
+            <outline type="rss" text="ZDNet | Security" title="ZDNet | Security" xmlUrl="http://www.zdnet.com/blog/security/rss" htmlUrl="https://www.zdnet.com/"/>
+            <outline type="rss" text="SANS Internet Storm Center, InfoCON: green" title="SANS Internet Storm Center, InfoCON: green" xmlUrl="http://iscxml.sans.org/rssfeed.xml" htmlUrl="https://isc.sans.edu"/>
+            <outline type="rss" text="Trend Micro Research, News and Perspectives" title="Trend Micro Research, News and Perspectives" xmlUrl="http://feeds.trendmicro.com/TrendMicroSimplySecurity" htmlUrl="http://feed.informer.com/digests/G5HRN3DTV4/feeder"/>
+            <outline type="rss" text="The Hacker News" title="The Hacker News" xmlUrl="http://thehackernews.com/feeds/posts/default" htmlUrl="https://thehackernews.com"/>
+            <outline type="rss" text="Packet Storm Security" title="Packet Storm Security" xmlUrl="http://packetstormsecurity.org/headlines.xml" htmlUrl="https://packetstormsecurity.com/"/>
+            <outline type="rss" text="CyberScoop" title="CyberScoop" xmlUrl="https://www.cyberscoop.com/feed/" htmlUrl="https://cyberscoop.com/"/>
+            <outline type="rss" text="SecurityWeek" title="SecurityWeek" xmlUrl="http://feeds.feedburner.com/Securityweek" htmlUrl="https://www.securityweek.com/"/>
+            <outline type="rss" text="Gizmodo Security" title="Gizmodo Security" xmlUrl="http://gizmodo.com/tag/security/rss" htmlUrl="https://gizmodo.com/tag/security"/>
+            <outline type="rss" text="Errata Security" title="Errata Security" xmlUrl="http://erratasec.blogspot.com/feeds/posts/default" htmlUrl="https://blog.erratasec.com/"/>
+            <outline type="rss" text="The Register – Security" title="The Register – Security" xmlUrl="http://www.theregister.co.uk/security/headlines.atom" htmlUrl="https://www.theregister.com/security/"/>
+            <outline type="rss" text="Softpedia News / Security" title="Softpedia News / Security" xmlUrl="http://news.softpedia.com/newsRSS/Security-5.xml" htmlUrl="https://news.softpedia.com/"/>
+            <outline type="rss" text="IT Security Guru " title="IT Security Guru " xmlUrl="http://itsecurityguru.org/feed/" htmlUrl="https://www.itsecurityguru.org/"/>
+            <outline type="rss" text="BleepingComputer" title="BleepingComputer" xmlUrl="http://www.bleepingcomputer.com/feed/" htmlUrl="https://www.bleepingcomputer.com/"/>
+            <outline type="rss" text="Dark Reading" title="Dark Reading" xmlUrl="http://www.darkreading.com/rss/all.xml" htmlUrl="https://www.darkreading.com"/>
+        </outline>
+        <outline text="Military" title="Military">
+            <outline type="rss" text="The Aviationist" title="The Aviationist" xmlUrl="http://theaviationist.com/feed/" htmlUrl="https://theaviationist.com/"/>
+            <outline type="rss" text="War on the Rocks" title="War on the Rocks" xmlUrl="http://warontherocks.com/feed/" htmlUrl="http://warontherocks.com"/>
+            <outline type="rss" text="USNI News" title="USNI News" xmlUrl="http://news.usni.org/feed" htmlUrl="https://news.usni.org/"/>
+            <outline type="rss" text="The Angry Staff Officer" title="The Angry Staff Officer" xmlUrl="http://angrystaffofficer.com/feed/" htmlUrl="https://angrystaffofficer.com"/>
+            <outline type="rss" text="War Is Boring - Medium" title="War Is Boring - Medium" xmlUrl="https://medium.com/feed/war-is-boring" htmlUrl="https://medium.com/war-is-boring?source=rss----2ce4bbcf83bb---4"/>
+            <outline type="rss" text="Small Wars Journal by Arizona State University" title="Small Wars Journal by Arizona State University" xmlUrl="http://smallwarsjournal.com/blog/atom.xml" htmlUrl="https://smallwarsjournal.com/"/>
+            <outline type="rss" text="Naval Today" title="Naval Today" xmlUrl="http://feeds.feedburner.com/Navaltoday" htmlUrl="https://www.navaltoday.com/"/>
+            <outline type="rss" text="Task &amp; Purpose" title="Task &amp; Purpose" xmlUrl="http://taskandpurpose.com/feed/" htmlUrl="https://taskandpurpose.com"/>
+            <outline type="rss" text="The War Zone" title="The War Zone" xmlUrl="https://www.thedrive.com/the-war-zone/feed" htmlUrl="https://www.twz.com"/>
+        </outline>
+        <outline text="Threat Blog Feed" title="Threat Blog Feed">
+            <outline type="rss" text="NCC Group Research Blog" title="NCC Group Research Blog" xmlUrl="https://research.nccgroup.com/feed/" htmlUrl="https://research.nccgroup.com"/>
+            <outline type="rss" text="Curated Intelligence" title="Curated Intelligence" xmlUrl="https://www.curatedintel.org/feeds/posts/default" htmlUrl="https://www.curatedintel.org/"/>
+            <outline type="rss" text="The GreyNoise Blog" title="The GreyNoise Blog" xmlUrl="https://www.greynoise.io/blog/rss.xml" htmlUrl="https://www.greynoise.io"/>
+            <outline type="rss" text="Red Canary" title="Red Canary" xmlUrl="https://www.redcanary.co/feed/" htmlUrl="https://redcanary.com/"/>
+            <outline type="rss" text="@BushidoToken Threat Intel" title="@BushidoToken Threat Intel" xmlUrl="https://bushidotoken.blogspot.com/feeds/posts/default" htmlUrl="https://blog.bushidotoken.net/"/>
+            <outline type="rss" text="Cisco Talos Blog" title="Cisco Talos Blog" xmlUrl="http://vrt-sourcefire.blogspot.com/feeds/posts/default" htmlUrl="https://blog.talosintelligence.com/"/>
+            <outline type="rss" text="Unnamed Newsletter" title="Unnamed Newsletter" xmlUrl="https://feedly.com/email/uwzmsghmbez23sdzpssf"/>
+            <outline type="rss" text="Google Online Security Blog" title="Google Online Security Blog" xmlUrl="http://googleonlinesecurity.blogspot.com/atom.xml" htmlUrl="http://security.googleblog.com/"/>
+            <outline type="rss" text="Microsoft Security Blog" title="Microsoft Security Blog" xmlUrl="https://www.microsoft.com/en-us/security/blog/feed/" htmlUrl="https://www.microsoft.com/en-us/security/blog/"/>
+            <outline type="rss" text="Threat Intelligence" title="Threat Intelligence" xmlUrl="https://www.mandiant.com/resources/blog/rss.xml" htmlUrl="https://cloud.google.com/blog/topics/threat-intelligence/"/>
+        </outline>
+        <outline text="Youtube ICS" title="Youtube ICS">
+            <outline type="rss" text="Unnamed Newsletter" title="Unnamed Newsletter" xmlUrl="https://feedly.com/email/qy6hq4rpq6x4hpa2ed3z"/>
+            <outline type="rss" text="S4 Events" title="S4 Events" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UC5MdLu7ji_eyGiTfigk75lQ" htmlUrl="https://www.youtube.com/channel/UC5MdLu7ji_eyGiTfigk75lQ"/>
+            <outline type="rss" text="NetworkChuck" title="NetworkChuck" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UC9x0AN7BWHpCDHSm9NiJFJQ" htmlUrl="https://www.youtube.com/channel/UC9x0AN7BWHpCDHSm9NiJFJQ"/>
+            <outline type="rss" text="Nozomi Networks" title="Nozomi Networks" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCcYhFsbFID6gwkU8DjfIycw" htmlUrl="https://www.youtube.com/channel/UCcYhFsbFID6gwkU8DjfIycw"/>
+            <outline type="rss" text="Unsupervised Learning" title="Unsupervised Learning" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCnCikd0s4i9KoDtaHPlK-JA" htmlUrl="https://www.youtube.com/channel/UCnCikd0s4i9KoDtaHPlK-JA"/>
+            <outline type="rss" text="Dragos: OT Cybersecurity" title="Dragos: OT Cybersecurity" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UC3Ii8YoD6qKJQ1KGYu4RXYw" htmlUrl="https://www.youtube.com/channel/UC3Ii8YoD6qKJQ1KGYu4RXYw"/>
+            <outline type="rss" text="Red Siege" title="Red Siege" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UC4rR_-qnJXny4LsCfxW418g" htmlUrl="https://www.youtube.com/channel/UC4rR_-qnJXny4LsCfxW418g"/>
+        </outline>
+        <outline text="ICS" title="ICS">
+            <outline type="rss" text="Security Archives | Radware Blog" title="Security Archives | Radware Blog" xmlUrl="https://blog.radware.com/security/feed/" htmlUrl="https://www.radware.com/blog/security/"/>
+            <outline type="rss" text="Dragos" title="Dragos" xmlUrl="https://dragos.com/feed/" htmlUrl="https://www.dragos.com"/>
+            <outline type="rss" text="Siemens ProductCERT Security Advisories" title="Siemens ProductCERT Security Advisories" xmlUrl="https://cert-portal.siemens.com/productcert/rss/advisories.atom"/>
+            <outline type="rss" text="Tom Alrich's Blog" title="Tom Alrich's Blog" xmlUrl="http://tomalrichblog.blogspot.com/feeds/posts/default" htmlUrl="http://tomalrichblog.blogspot.com/"/>
+            <outline type="rss" text="Emerson Automation Experts" title="Emerson Automation Experts" xmlUrl="http://feeds.feedburner.com/EmersonProcessXperts" htmlUrl="https://www.emersonautomationexperts.com/"/>
+            <outline type="rss" text="Nozomi Networks security portal RSS Feed" title="Nozomi Networks security portal RSS Feed" xmlUrl="https://security.nozominetworks.com/rss.xml" htmlUrl="https://security.nozominetworks.com"/>
+            <outline type="rss" text="CISA Analysis Reports" title="CISA Analysis Reports" xmlUrl="https://www.us-cert.gov/ncas/analysis-reports.xml" htmlUrl="https://www.cisa.gov/"/>
+            <outline type="rss" text="//SCADAS.EC" title="//SCADAS.EC" xmlUrl="http://scadamag.infracritical.com/index.php/feed/" htmlUrl="http://scadamag.infracritical.com"/>
+            <outline type="rss" text="The Fuse" title="The Fuse" xmlUrl="http://energyfuse.org/feed/" htmlUrl="https://thefuse.org/"/>
+            <outline type="rss" text="Rockwell Automation" title="Rockwell Automation" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UC0q6j_EisHf1o_olWCvUHdA" htmlUrl="https://www.youtube.com/channel/UC0q6j_EisHf1o_olWCvUHdA"/>
+            <outline type="rss" text="DDoS Threats &amp; Security Attacks: DDoS Reports &amp; Security Threats" title="DDoS Threats &amp; Security Attacks: DDoS Reports &amp; Security Threats" xmlUrl="https://feedproxy.feedly.com/0e9fa732-073c-4385-a396-8662fdaa2f76" htmlUrl="https://www.radware.com/security/threat-advisories-attack-reports/"/>
+            <outline type="rss" text="Nozomi Blog" title="Nozomi Blog" xmlUrl="https://feedly.com/web/7e836aec-0b74-4f85-ac2f-60cd1264a43c" htmlUrl="https://www.nozominetworks.com/blog"/>
+            <outline type="rss" text="Deploy Securely" title="Deploy Securely" xmlUrl="https://haydock.substack.com/feed" htmlUrl="https://blog.stackaware.com"/>
+            <outline type="rss" text="ISAGCA" title="ISAGCA" xmlUrl="https://gca.isa.org/blog/rss.xml" htmlUrl="https://gca.isa.org/blog"/>
+            <outline type="rss" text="Insane Cyber" title="Insane Cyber" xmlUrl="https://insanecyber.com/feed/" htmlUrl="https://insanecyber.com/"/>
+            <outline type="rss" text="Industrial Control Systems (ICS) – Security Intelligence" title="Industrial Control Systems (ICS) – Security Intelligence" xmlUrl="https://securityintelligence.com/tag/industrial-control-systems-ics/feed/" htmlUrl="https://securityintelligence.com"/>
+            <outline type="rss" text="EIA" title="EIA" xmlUrl="http://www.eia.gov/rss/todayinenergy.xml" htmlUrl="http://www.eia.gov/todayinenergy"/>
+            <outline type="rss" text="Utility Dive - Latest News" title="Utility Dive - Latest News" xmlUrl="https://www.utilitydive.com/feeds/news/" htmlUrl="https://www.utilitydive.com/news/"/>
+            <outline type="rss" text="OTbase by Langner" title="OTbase by Langner" xmlUrl="https://www.langner.com/feed/" htmlUrl="https://www.langner.com"/>
+            <outline type="rss" text="ICS Advisories" title="ICS Advisories" xmlUrl="http://ics-cert.us-cert.gov/advisories/advisories.xml" htmlUrl="https://www.cisa.gov/"/>
+            <outline type="rss" text="Control.com" title="Control.com" xmlUrl="http://www.control.com/rss/" htmlUrl="https://control.com"/>
+            <outline type="rss" text="Control Engineering Europe - All Articles" title="Control Engineering Europe - All Articles" xmlUrl="http://www.controlengeurope.com/rss/all.ashx" htmlUrl="https://www.controlengeurope.com/rss/all.ashx"/>
+            <outline type="rss" text="Claroty Press Releases" title="Claroty Press Releases" xmlUrl="https://feedproxy.feedly.com/b58ccbdf-c1c6-453f-877a-f1791044a0ec" htmlUrl="https://claroty.com/newsroom"/>
+            <outline type="rss" text="Chemical Facility Security News" title="Chemical Facility Security News" xmlUrl="http://chemical-facility-security-news.blogspot.com/feeds/posts/default" htmlUrl="https://chemical-facility-security-news.blogspot.com/"/>
+            <outline type="rss" text="&quot;SCADA security&quot; - Google News" title="&quot;SCADA security&quot; - Google News" xmlUrl="http://news.google.com/news?svnum=10&amp;as_scoring=r&amp;hl=en&amp;tab=wn&amp;ned=us&amp;aq=f&amp;aq=f&amp;aq=f&amp;q=SCADA+security&amp;ie=UTF-8&amp;nolr=1&amp;output=rss" htmlUrl="https://news.google.com/search?hl=en-US&amp;gl=US&amp;ceid=US:en&amp;q=SCADA+security"/>
+            <outline type="rss" text="Alerts" title="Alerts" xmlUrl="http://www.us-cert.gov/current/index.rdf" htmlUrl="https://www.cisa.gov/"/>
+            <outline type="rss" text="Dale Peterson: ICS Security Catalyst" title="Dale Peterson: ICS Security Catalyst" xmlUrl="https://dale-peterson.com/feed/" htmlUrl="https://dale-peterson.com/"/>
+            <outline type="rss" text="Team82 Disclosure Dashboard" title="Team82 Disclosure Dashboard" xmlUrl="https://claroty.com/team82/disclosure-dashboard/feed" htmlUrl="https://claroty.com"/>
+            <outline type="rss" text="OMRON Industrial Automation" title="OMRON Industrial Automation" xmlUrl="http://www.ia.omron.com/rss/rss10.rdf" htmlUrl="https://www.ia.omron.com/"/>
+            <outline type="rss" text="Forescout" title="Forescout" xmlUrl="http://www.forescout.com/feed/" htmlUrl="https://www.forescout.com/"/>
+            <outline type="rss" text="CISA Cybersecurity Advisories" title="CISA Cybersecurity Advisories" xmlUrl="http://www.us-cert.gov/channels/techalerts.rdf" htmlUrl="https://www.cisa.gov/"/>
+            <outline type="rss" text="POWER Magazine" title="POWER Magazine" xmlUrl="https://www.powermag.com/feed/" htmlUrl="https://www.powermag.com/"/>
+            <outline type="rss" text="Industrial Cyber" title="Industrial Cyber" xmlUrl="https://industrialcyber.co/feed/" htmlUrl="https://industrialcyber.co/"/>
+        </outline>
+        <outline type="rss" text="Unnamed Newsletter" title="Unnamed Newsletter" xmlUrl="https://feedly.com/email/617st2u1ou538pca5fkw"/>
+    </body>
+</opml>
